@@ -27,6 +27,9 @@ jobs:
     - name: Install dependencies
       run: npm ci
     
+    - name: Test holiday data
+      run: npm test
+
     - name: Run type check
       run: npm run build
     
@@ -36,7 +39,7 @@ jobs:
       with:
         name: build-files
         path: |
-          main.js
-          manifest.json
-          styles.css
+          dist/main.js
+          dist/manifest.json
+          dist/styles.css
         retention-days: 7
